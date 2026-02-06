@@ -1,0 +1,52 @@
+*{
+    
+    margin: 0;
+    padding: 0;
+    border-collapse: collapse;
+}
+
+body{
+
+    background-image: url("..//IMG/2.2\ -\ fondo.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+
+}
+
+.recuadro{
+
+    background-color: rgba(255, 191, 0, 0.796);
+    display: block;
+    margin-inline: auto;
+    width:500px;
+    height: 400px;
+    margin-top: 200px;
+    border-radius: 10px;
+    border: solid 1px black;
+}
+
+.boton{
+    margin-bottom: 20px;
+    margin-top: 20px;
+    height: 30px;
+    width: 80px;
+    font-size: 15px;
+}
+
+p{
+    margin-bottom: 30px;
+    margin-top: 30px;
+    font-weight: bolder;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h2{
+    padding-top: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.preu{
+    width: 50px;
+    text-align: center;
+}
